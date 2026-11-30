@@ -168,25 +168,6 @@ export default async function RootLayout({
           data-cfasync="false"
           src="https://bauval.org/21/f62d272a32da38d529500084e7bf65fe"
         ></script>
-
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-          atOptions = {
-            'key' : '0ed95602f3ff2e4b2adf5153420e5e51',
-            'format' : 'iframe',
-            'height' : 300,
-            'width' : 160,
-            'params' : {}
-          };
-          `,
-          }}
-        />
-        <script
-          async
-          data-cfasync="false"
-          src="https://bauval.org/22/0ed95602f3ff2e4b2adf5153420e5e51"
-        ></script>
       </head>
       <body
         suppressHydrationWarning
